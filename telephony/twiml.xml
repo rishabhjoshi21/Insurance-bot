@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Response>
+    <Dial>
+        <Sip
+            username="shieldcare"
+            password="YOUR_SIP_PASSWORD">
+            sip:YOUR_TWILIO_NUMBER@YOUR_LIVEKIT_SIP_ENDPOINT;transport=tcp
+        </Sip>
+    </Dial>
+</Response>
